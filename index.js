@@ -26,3 +26,22 @@
 // 2. Omega Notation - Best case complexity
 // 3. Theta Notation - Average case complexity
 // ---------------------------------------------
+
+// Big-O Notation
+// The worst case complexity of an algorithm is represented using the Big-O notation
+// Big-O notation describes the complexity of an algorithm using algebraic terms
+// It has two important characteristics
+// - It is expressed in terms of the input
+// - It focuses on the bigger picture without getting caught up in the minute details
+
+// -> Big-O Complexity (Fastest to Slowest)
+// O(1)       - Constant
+// O(log n)   - Logarithmic (Input size reduces by a fraction, e.g., half, every iteration)
+// O(n)       - Linear
+// O(n log n) - Linearithmic / Log-linear
+// O(n²)      - Quadratic (O(n^2))
+// O(n³)      - Cubic
+// O(2ⁿ)      - Exponential (O(2^n))
+// O(n!)      - Factorial
+
+// ---------------------------------------------
