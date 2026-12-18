@@ -139,9 +139,9 @@ function isPrime(number) {
     return true;
 }
 
-console.log(isPrime(1)); // false
-console.log(isPrime(5)); // true
-console.log(isPrime(4)); // false
+// console.log(isPrime(1)); // false
+// console.log(isPrime(5)); // true
+// console.log(isPrime(4)); // false
 
 // Big-O = O(n)
 
@@ -167,9 +167,68 @@ function isPrime(number) {
     return true;
 }
 
-console.log(isPrime(1)); // false
-console.log(isPrime(5)); // true
-console.log(isPrime(4)); // false
+// console.log(isPrime(1)); // false
+// console.log(isPrime(5)); // true
+// console.log(isPrime(4)); // false
 
 // Big-O = O(sqrt(n))
+
+// ---------------------------------------------
+// Power of Two
+// Problem - Given a positive integer 'n', determine if the number is power of 2 or not
+// An integer is a power of two if there exist an integer 'x' such that 'n' === nˣ
+// isPowerOfTwo(1) = true (2⁰)
+// isPowerOfTwo(2) = true (2¹)
+// isPowerOfTwo(5) = false
+
+// Power of two - Pseudocode
+// n = 8
+// 8/2 = 4 (remainder 0)
+// 4/2 = 2 (remainder 0)
+// 2/2 = 1 (remainder 1)
+
+function isPowerOfTwo(num) {
+    if (num < 1) {
+        return false;
+    }
+    while(num > 1) {
+        if (num % 2 !== 0) {
+            return false;
+        }
+        num = num / 2;
+    }
+    return true;
+}
+
+// console.log(isPowerOfTwo(1)); // true
+// console.log(isPowerOfTwo(2)); // true
+// console.log(isPowerOfTwo(5)); // false
+
+// Big-O = O(logn)
+
+// Optimized approach
+function isPowerofTwoBitWise(num) {
+    if (num < 1) {
+        return false;
+    }
+    return (num & (num -1)) === 0
+}
+
+console.log(isPowerOfTwo(1)); // true
+console.log(isPowerOfTwo(2)); // true
+console.log(isPowerOfTwo(5)); // false
+
+// Bitwise Power of two
+// 1 -> 1
+// 2 -> 10
+// 3 -> 100
+// 4 -> 1000
+
+// 1-0001   2-0010  3-0100  4-1000
+// 0-0000   1-0001  2-0010  3-0100
+// ------   ------  ------  ------
+// 0-0000   0-0000  0-0000  0-0000
+
+// Big-O = O(1)
+
 // ---------------------------------------------
