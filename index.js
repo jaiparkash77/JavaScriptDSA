@@ -248,3 +248,39 @@ function isPowerofTwoBitWise(num) {
 // - Recustion is a topic that is not the most straight forward to understand. Do not give up if you struggle with the concept.
 
 // ---------------------------------------------
+// Recursive fibonacci sequence
+// Problem - Given a number 'n', find the nth element of the Fibonacci sequence
+// In mathamatics, Fibonacci sequence is a sequence in which each number is the sum of the two precedings once.
+// The first two number in the sequence are 0 and 1. (0,1,1,2,3,5,8,...)
+// recursiveFibonacci(0) = 0
+// recursiveFibonacci(1) = 1
+// recursiveFibonacci(6) = 8
+
+// Tips for recursive solutions
+// - Figure out how to break down the problem into smaller versions of the same problem
+// - Identify the base of recursion
+
+// Defining the approach
+// If F represents a function to calculate the Fibonacci number, then
+// Fn = Fn-1 + Fn-2
+// F0 = 0 and F1 = 1
+
+// F2 = F1 + F0
+// F2 = 1 + 0
+// F2 = 1
+
+function recursiveFibonacci(num) {
+    if (num < 2) {
+        return num;
+    }
+    return recursiveFibonacci(num - 1) + recursiveFibonacci(num - 2);
+}
+
+console.log(recursiveFibonacci(0)); // 0
+console.log(recursiveFibonacci(1)); // 1
+console.log(recursiveFibonacci(6)); // 8
+
+// Iterative - O(n)
+// Recursive - O(2^n)
+
+// ---------------------------------------------
