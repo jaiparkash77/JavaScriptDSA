@@ -214,9 +214,9 @@ function isPowerofTwoBitWise(num) {
     return (num & (num -1)) === 0
 }
 
-console.log(isPowerOfTwo(1)); // true
-console.log(isPowerOfTwo(2)); // true
-console.log(isPowerOfTwo(5)); // false
+// console.log(isPowerOfTwo(1)); // true
+// console.log(isPowerOfTwo(2)); // true
+// console.log(isPowerOfTwo(5)); // false
 
 // Bitwise Power of two
 // 1 -> 1
@@ -230,5 +230,21 @@ console.log(isPowerOfTwo(5)); // false
 // 0-0000   0-0000  0-0000  0-0000
 
 // Big-O = O(1)
+
+// ---------------------------------------------
+// Recursion
+
+// What?
+// Recursion is a problem solving technique where solution depends on solutions to smaller instances of the same problem
+// Recursion is when function calls itself
+
+// Why?
+// A great technique to simplify your solution
+// If you find yourself breaking down your problem into smaller versions of same problem, recursion is very useful
+
+// Few points about recursion
+// - Every recursive solution needs to have a base case - a condition to terminate the recusion.
+// - Recursion might simplify solving a problem but it does not always translate to a faster solution. A recursive solution may be far worse compared to an iterative solution.
+// - Recustion is a topic that is not the most straight forward to understand. Do not give up if you struggle with the concept.
 
 // ---------------------------------------------
