@@ -325,3 +325,39 @@ function linearSearch(arr, target) {
 // Big-O - O(n)
 
 // ---------------------------------------------
+// Binary Search
+// Problem - Given a sorted array of 'n' elements and a target element 't', find the index of 't' in the array. Return -1 if the target element is not found.
+// arr = [-5, 2, 4, 6, 10], t = 10 -> should return 4
+// arr = [-5, 2, 4, 6, 10], t = 6 -> should return 3
+// arr = [-5, 2, 4, 6, 10], t = 20 -> should return -1
+
+// Binary Search Pseudocode
+// If the array is empty, return -1 as the element can not be found
+// If the array has element, find the middle element in the array. If the target is equal to middle element, return the middle element index.
+// If the target is less than the middle element, binary search left half of the array.
+// If the target is greater than the middle element, binary search right half of the array.
+
+function binarySearch(arr, target) {
+    let leftIndex = 0;
+    let rightIndex = arr.length - 1;
+    while(leftIndex <= rightIndex) {
+        let midIndex = Math.floor((leftIndex + rightIndex) / 2);
+        if (arr[midIndex] === target) {
+            return midIndex;
+        }
+        if (arr[midIndex] < target) {
+            leftIndex = midIndex + 1;
+        } else {
+            rightIndex = midIndex - 1;
+        }
+    }
+    return -1;
+}
+
+// console.log(binarySearch([-5, 2, 4, 6, 10], 10)); // 4
+// console.log(binarySearch([-5, 2, 4, 6, 10], 6)); // 3
+// console.log(binarySearch([-5, 2, 4, 6, 10], 20)); // -1
+
+// Big-O = O(logn)
+
+// ---------------------------------------------
