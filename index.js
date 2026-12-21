@@ -501,3 +501,39 @@ function quickSort(arr) {
 // Avg case - O(nlogn)
 
 // ---------------------------------------------
+// Merge Sort
+// Problem - Given an array of integers, sort the array.
+// const arr = [-6, 20, 8, -2, 4]
+// mergeSort(arr) => Should return [-6, -2, 4, 8, 20]
+
+// Merge Sort idea
+// - Divide the array into sub arrays, each containing only one element (An array with one element is consirdered sorted)
+// - Repeatedly merge the sub arrays to produce new sorted sub arrays until there is only one sub array remaining. That will be the sorted array.
+function mergeSort(arr) {
+    if(arr.length < 2) {
+        return arr;
+    }
+    const mid = Math.floor(arr.length / 2);
+    const leftArray = arr.slice(0, mid);
+    const righArray = arr.slice(mid);
+    return merge(mergeSort(leftArray), mergeSort(righArray));
+}
+
+function merge(leftArray, righArray) {
+    const sortedArray = [];
+    while(leftArray.length && righArray.length) {
+        if(leftArray[0] <= righArray[0]) {
+            sortedArray.push(leftArray.shift());
+        } else {
+            sortedArray.push(righArray.shift());
+        }
+    }
+    return [...sortedArray, ...leftArray, ...righArray];
+}
+
+// const arr = [8, 20, -2, 4, -6];
+// console.log(mergeSort(arr)); // [-6, -2, 4, 8, 20]
+
+// Big-O - O(nlogn)
+
+// ---------------------------------------------
