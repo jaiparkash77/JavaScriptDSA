@@ -537,3 +537,37 @@ function merge(leftArray, righArray) {
 // Big-O - O(nlogn)
 
 // ---------------------------------------------
+// -> Misc. Problems
+
+// Cartesian Product
+// Problem - Given two finite non-empty sets find their Cartesian Product
+// In mathametics, specially set theory, the Cartesian product of two sets A and B, denoted A*B, is the set of all ordered pairs (a,b) where a is in A and b is in B
+
+// const A = [1,2]
+// const B = [3,4]
+// A*B = [[1,3], [1,4], [2,3], [2,4]]
+
+// const C = [1,2]
+// const D = [3,4,5]
+// C*D = [[1,3], [1,4], [1,5], [2,3], [2,4], [2,5]]
+
+// Cartesian product idea
+// Traverse each array and pair each element in the first array with each element in the second array
+
+function cartesianProduct(arr1, arr2){
+    let result = [];
+    for(let i=0;i<arr1.length;i++) {
+        for(j=0; j< arr2.length; j++) {
+            result.push([arr1[i], arr2[j]]);
+        }
+    }
+    console.log(result)
+};
+
+const arr1 = [1,2];
+const arr2 = [3,4,5];
+// console.log(cartesianProduct(arr1, arr2)); // [[1,3], [1,4], [1,5], [2,3], [2,4], [2,5]]
+
+// Big-O = O(nm)
+
+// ---------------------------------------------
